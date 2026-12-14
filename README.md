@@ -1,5 +1,11 @@
 # 💫 About Me:
-I'm Web Developer.<br>I'm experienced making interactive UI/UX Website.
+I'm a Web Developer and Programmer passionate about building interactive, modern, and user-friendly digital experiences.
+
+I enjoy developing websites, exploring new technologies, experimenting with programming languages, and turning creative ideas into functional projects.
+
+Currently exploring: Python, Frontend Development, and Software Engineering.
+
+Always learning. Always building. Always improving.
 
 
 ## 🌐 Socials:
